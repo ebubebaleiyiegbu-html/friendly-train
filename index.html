@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Periodic Table</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            background: black;
+            font-family: arial sans-serif;
+            color: whitesmoke;
+            display: grid;
+            place-items: center;
+            padding: 20px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .grid{
+            display: grid;
+            grid-template-columns: repeat(9, 100px);
+            gap: 15px;
+        }
+
+        .bot{
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: 5px solid;
+            border-radius: 10px;
+            width: 100px;
+            height: 100px;
+            text-align: center;
+            font-weight: bold;
+
+        }
+
+        .bot span{
+            font-size: 15px;
+            margin-top: 5px;
+            font-weight: bold;
+        }
+
+        .social{
+            border-color: rgb(239, 255, 13);
+            color: yellow;
+        }
+
+        .work{
+            border-color:greenyellow;
+            color: greenyellow;
+        }
+
+        .dev{
+            border-color: rgb(60, 46, 255);
+            color: rgb(31, 64, 255);
+        }
+
+        .fun{
+            border-color: red;
+            color: red;
+        }
+
+        .legacy {
+        margin-top: 40px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        }
+
+        .legacy-row {
+        display: flex;
+        gap: 20px;
+        margin: 5px 0;
+        }
+
+        .legacy-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        }
+
+        .legacy-color {
+        width: 15px;
+        height: 15px;
+        border-radius: 3px;
+        }
+        
+        .social-color{
+        background: yellow;
+        }
+
+        .dev-color{
+            background: rgb(38, 0, 255);
+        }
+
+        .work-color{
+            background: rgb(30, 255, 0);
+        }
+
+        .fun-color{
+            background: rgb(250, 5, 5);
+        }
+    </style>
+</head>
+<body>
+    <section class="grid">
+        <div class="bot social">Li <span>Linkedin</span></div>
+        <div class="bot social">Fb <span>Facebook</span></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div class="bot dev">Db <span>Dribble</span></div>
+        <div class="bot work">Ct <span>Commit</span></div>
+        <div class="bot work">Sl <span>Slack</span></div>
+
+        <div class="bot fun">Wk <span>Wikipedia</span></div>
+        <div class="bot fun">Sp <span>Spotify</span></div>
+        <div class="bot social">Tw <span>Twitter</span></div>
+        <div class="bot social">Tc <span>Twitch</span></div>
+        <div class="bot work">Gt <span>Github</span></div>
+        <div class="bot work">Yr <span>Yarn</span></div>
+        <div class="bot dev">Il <span>Illustrator</span></div>
+        <div class="bot dev">Te <span>telestats</span></div>
+        <div class="bot dev">Wu <span>Wunderlist</span></div>
+
+
+
+        <div class="bot fun">Cv <span>Cooking</span></div>
+        <div class="bot fun">Dg <span>Dog girls</span></div>
+        <div class="bot fun">Tg <span>Toggi</span></div>
+        <div class="bot dev">Gg <span>Google</span></div>
+        <div class="bot dev">Ex <span>Excler</span></div>
+        <div class="bot work">So <span>Stackolv</span></div>
+        <div class="bot work">Pt <span>Photoshop</span></div>
+        <div class="bot dev">Cd <span>Coding</span></div>
+        <div class="bot dev">Tr <span>Travel</span></div>
+
+
+        <div></div>
+        <div class="bot social">In <span>Instagram</span></div>
+        <div class="bot fun">Mu <span>Musical</span></div>
+        <div class="bot fun">Me <span>Memes</span></div>
+        <div class="bot work">No <span>Notion</span></div>
+        <div class="bot social">Rd <span>Reddit</span></div>
+        <div class="bot work">Re <span>Research</span></div>
+        <div class="bot work">St <span>Stats</span></div>
+        <div class="bot work">Ad <span>Ads</span></div>
+   </section>
+
+   <section class="legacy">
+        <div class="legacy-row">
+            <div style="display: flex; flex-direction: row;">
+                <div class="legacy-item"><div class="legacy-color social-color"></div>&nbsp;Social Media&nbsp;&nbsp;</div>
+                <div class="legacy-item"><div class="legacy-color work-color"></div>Serious Work&nbsp;&nbsp;</div>
+                <div class="legacy-item"><div class="legacy-color dev-color"></div>Personal Development&nbsp;</div>
+                <div class="legacy-item"><div class="legacy-color fun-color"></div>Fun Stuff</div>
+            </div><br>
+
+            <div class="legacy-row">
+                <i class="fa fa-arrow-right"></i>Across the table: Importance
+            </div>
+
+            <div class="legacy-row">
+                <i class="fa fa-arrow-down"></i>Down the table: Time Spent
+            </div>
+        </div>
+   </section>
+
+</body>
+</html>
